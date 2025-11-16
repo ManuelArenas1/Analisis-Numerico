@@ -1,18 +1,18 @@
 'use client'
 
 import { useState } from 'react'
-import { ChapterLayout } from '../components/chapter-layout'
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card.tsx'
-import { Button } from '../components/ui/button'
-import { Input } from '../components/ui/input'
-import { Label } from '../components/ui/label'
-import { Checkbox } from '../components/ui/checkbox'
-import { Alert, AlertDescription } from '../components/ui/alert'
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '../components/ui/tabs'
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../components/ui/select'
+import { ChapterLayout } from '@/components/chapter-layout'
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
+import { Button } from '@/components/ui/button'
+import { Input } from '@/components/ui/input'
+import { Label } from '@/components/ui/label'
+import { Checkbox } from '@/components/ui/checkbox'
+import { Alert, AlertDescription } from '@/components/ui/alert'
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import { AlertCircle, Network, Download, Info } from 'lucide-react'
-import { solveLinearSystems } from '../lib/chapter2-methods'
-import type { LinearSystemResult } from '../lib/chapter2-methods'
+import { solveLinearSystems } from '@/lib/chapter2-methods'
+import type { LinearSystemResult } from '@/lib/chapter2-methods'
 
 export default function Chapter2Page() {
   const [matrixSize, setMatrixSize] = useState('3')
@@ -358,7 +358,7 @@ Razón: ${results.comparison.reason}
                             </div>
                           </div>
 
-                          <Alert className={data.converges ? 'bg-green-50 dark:bg-green-950' : 'bg-yellow-50 dark:bg-yellow-950'}>
+                          <Alert className={data.converges ? 'bg-green-50 dark:bg-green-650' : 'bg-yellow-50 dark:bg-yellow-650'}>
                             <Info className="h-4 w-4" />
                             <AlertDescription>
                               {data.converges
